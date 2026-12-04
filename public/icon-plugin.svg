@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg-plugin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="badge-plugin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8b5cf6"/>
+      <stop offset="100%" style="stop-color:#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <!-- Base TopMedica -->
+  <rect x="6" y="6" width="156" height="156" rx="34" fill="url(#bg-plugin)"/>
+  <rect x="6" y="6" width="156" height="70" rx="34" fill="rgba(255,255,255,0.12)"/>
+  <rect x="74" y="39" width="20" height="90" rx="7" fill="white"/>
+  <rect x="39" y="74" width="90" height="20" rx="7" fill="white"/>
+  <!-- Badge inferior derecho: Plugin / Conector -->
+  <circle cx="138" cy="138" r="34" fill="url(#badge-plugin)" stroke="#ffffff" stroke-width="6"/>
+  <path d="M133 122v6h-4a3 3 0 0 0-3 3v7c0 6.1 4.5 11.1 10.4 11.9V155h3.2v-5.1c5.9-.8 10.4-5.8 10.4-11.9v-7a3 3 0 0 0-3-3h-4v-6h-3.2v6h-3.6v-6H133z" fill="white"/>
+</svg>

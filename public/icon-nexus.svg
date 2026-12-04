@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg-nexus" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="badge-nexus" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0ea5e9"/>
+      <stop offset="100%" style="stop-color:#0284c7"/>
+    </linearGradient>
+  </defs>
+  <!-- Base TopMedica -->
+  <rect x="6" y="6" width="156" height="156" rx="34" fill="url(#bg-nexus)"/>
+  <rect x="6" y="6" width="156" height="70" rx="34" fill="rgba(255,255,255,0.12)"/>
+  <rect x="74" y="39" width="20" height="90" rx="7" fill="white"/>
+  <rect x="39" y="74" width="90" height="20" rx="7" fill="white"/>
+  <!-- Badge inferior derecho: Escudo Nexus -->
+  <circle cx="138" cy="138" r="34" fill="url(#badge-nexus)" stroke="#ffffff" stroke-width="6"/>
+  <path d="M138 120l13 5.5v9.8c0 8.5-5.5 16.3-13 19.2-7.5-2.9-13-10.7-13-19.2v-9.8L138 120z" fill="white"/>
+  <path d="M132.5 137.5l3.7 3.7 7.3-7.3" fill="none" stroke="#0284c7" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

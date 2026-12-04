@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg-usa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <clipPath id="clip-usa">
+      <circle cx="138" cy="138" r="31"/>
+    </clipPath>
+  </defs>
+  <!-- Base TopMedica -->
+  <rect x="6" y="6" width="156" height="156" rx="34" fill="url(#bg-usa)"/>
+  <rect x="6" y="6" width="156" height="70" rx="34" fill="rgba(255,255,255,0.12)"/>
+  <rect x="74" y="39" width="20" height="90" rx="7" fill="white"/>
+  <rect x="39" y="74" width="90" height="20" rx="7" fill="white"/>
+  <!-- Badge inferior derecho: Bandera USA -->
+  <circle cx="138" cy="138" r="34" fill="#ffffff"/>
+  <g clip-path="url(#clip-usa)">
+    <rect x="106" y="107" width="64" height="62" fill="#ffffff"/>
+    <rect x="106" y="107" width="64" height="7" fill="#dc2626"/>
+    <rect x="106" y="120" width="64" height="7" fill="#dc2626"/>
+    <rect x="106" y="133" width="64" height="7" fill="#dc2626"/>
+    <rect x="106" y="146" width="64" height="7" fill="#dc2626"/>
+    <rect x="106" y="159" width="64" height="7" fill="#dc2626"/>
+    <rect x="106" y="107" width="32" height="33" fill="#1e3a8a"/>
+    <circle cx="115" cy="115" r="1.8" fill="white"/>
+    <circle cx="123" cy="115" r="1.8" fill="white"/>
+    <circle cx="131" cy="115" r="1.8" fill="white"/>
+    <circle cx="119" cy="123" r="1.8" fill="white"/>
+    <circle cx="127" cy="123" r="1.8" fill="white"/>
+    <circle cx="115" cy="131" r="1.8" fill="white"/>
+    <circle cx="123" cy="131" r="1.8" fill="white"/>
+    <circle cx="131" cy="131" r="1.8" fill="white"/>
+  </g>
+  <circle cx="138" cy="138" r="32.5" fill="none" stroke="#ffffff" stroke-width="4"/>
+</svg>

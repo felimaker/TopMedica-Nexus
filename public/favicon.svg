@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <filter id="shine">
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <!-- Blue rounded square -->
+  <rect width="32" height="32" rx="7" fill="url(#bg)"/>
+  <!-- Inner highlight -->
+  <rect width="32" height="14" rx="7" fill="rgba(255,255,255,0.12)"/>
+  <!-- White plus/cross -->
+  <rect x="14" y="7" width="4" height="18" rx="1.5" fill="white"/>
+  <rect x="7" y="14" width="18" height="4" rx="1.5" fill="white"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="bg-ai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="badge-ai" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f59e0b"/>
+      <stop offset="100%" style="stop-color:#d97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Base TopMedica -->
+  <rect x="6" y="6" width="156" height="156" rx="34" fill="url(#bg-ai)"/>
+  <rect x="6" y="6" width="156" height="70" rx="34" fill="rgba(255,255,255,0.12)"/>
+  <rect x="74" y="39" width="20" height="90" rx="7" fill="white"/>
+  <rect x="39" y="74" width="90" height="20" rx="7" fill="white"/>
+  <!-- Badge inferior derecho: CardioBrain IA -->
+  <circle cx="138" cy="138" r="34" fill="url(#badge-ai)" stroke="#ffffff" stroke-width="6"/>
+  <path d="M138 119l4.3 11.7L154 135l-11.7 4.3L138 151l-4.3-11.7L122 135l11.7-4.3L138 119z" fill="white"/>
+</svg>
