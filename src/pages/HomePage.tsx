@@ -13,23 +13,24 @@ export default function HomePage() {
         <div className="max-w-3xl space-y-4">
           <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 border border-blue-200 text-blue-700 text-xs font-bold">
             <ShieldCheck className="w-3.5 h-3.5" />
-            Ecosistema Clínico Unificado · TopMedica.app
+            Motor Central · TopMedica Nexus
           </span>
           <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">
-            Toda la suite clínica, auditoría y conectividad médica en un solo lugar
+            TopMedica Nexus: Motor de auditoría, conectividad y operaciones clínicas
           </h1>
           <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-            Conoce nuestras tres grandes plataformas —<strong>TopMedica App</strong>,{' '}
-            <strong>TopMedica Nexus</strong> y <strong>TopMedica Lab</strong>— junto con nuestras aplicaciones
-            especializadas de campo: <strong>TopMedica iPacks</strong> y <strong>TopMedica Remote</strong>.
+            Plataforma principal de <strong>TopMedica Nexus</strong> para evaluación clínica, gateway externo,
+            monitoreo en tiempo real, gestión de instituciones y centro de datos. Conecta de forma nativa con{' '}
+            <strong>TopMedica App</strong>, <strong>TopMedica Lab</strong>, <strong>iPacks</strong> y{' '}
+            <strong>Remote</strong>.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
-            <Link to="/app" className="btn-primary">
-              Explorar TopMedica App
+            <Link to="/nexus/dashboard" className="btn-primary">
+              Abrir TopMedica Nexus
               <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link to="/ipacks" className="btn-secondary">
-              Ver TopMedica iPacks (.exe)
+            <Link to="/nexus/login" className="btn-secondary">
+              Iniciar sesión Nexus
             </Link>
           </div>
         </div>
@@ -39,8 +40,8 @@ export default function HomePage() {
       <section className="space-y-5">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <p className="text-xs font-extrabold uppercase tracking-wider text-blue-600">Plataformas Core</p>
-            <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">Las 3 Grandes Suites de TopMedica</h2>
+            <p className="text-xs font-extrabold uppercase tracking-wider text-blue-600">Conexiones del Motor</p>
+            <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">Plataformas Conectadas a Nexus</h2>
           </div>
         </div>
 
